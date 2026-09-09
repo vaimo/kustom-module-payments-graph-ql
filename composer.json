@@ -4,6 +4,7 @@
     "type": "magento2-module",
     "version": "3.0.19",
     "license": "Apache-2.0",
+    "abandoned": "kustom/module-payments-graph-ql",
     "require": {
         "vaimo/kustom-module-base": "11.0.*",
         "vaimo/kustom-module-payments": "10.0.*",
